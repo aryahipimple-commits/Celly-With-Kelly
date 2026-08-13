@@ -1,9 +1,10 @@
 # Celly-With-Kelly
 Your New Virtual Swim Coach
 
+<img width="592" height="165" alt="Screenshot 2026-08-12 212109" src="https://github.com/user-attachments/assets/a57025cc-9c2a-41db-82a1-406f5956a581" />
+
 This swimming coach program uses AI to look at an image or video of a swimmer and figure out how to improve their technique. It uses a vision tool called YOLOv8 to track the swimmer’s body joints, such as their shoulders, elbows, hips, and knees, and then uses basic geometry math to calculate their body angles. Depending on the stroke that you chose, the code checks for common mistakes like a dropped elbow, a wide kick, or sunken hips that can slow you down when in the pool.  Lastly, it combines all this data to print out a helpful training report with specific swimming drills to fix your mistakes and help you swim much faster in the water.
 
 To get this project working, you first need to open your terminal and install the required tools by typing 'pip install --upgrade ultralytics opencv-python numpy yt-dlp'. These libraries are important because ultralytics finds the swimmer's joints, openCV reads the video files, numpy does the math to find body angles, and yt-dlp downloads clips from YouTube. After that, press "Ctrl + C" a few times to stop any background tasks on your Jetson, move into your project folder by typing 'cd swim-stroke-pose.v1i.yolov8', and start the program with the command 'python3 -u Final-Project.py'. The computer will ask you to type in your swimming stroke and then ask for your file, where you can paste a YouTube link, type a local video name like './swim.mp4', or type an image name like './test_swim.jpg'. Finally, the platform will read your file, print a customized swim drill report right on your screen, and save a brand new file named 'output_analysis.mp4' or output_analysis.jpg showing your swimmer with all the AI tracking lines drawn on top. DO NOT TYPE THE ' ' or " " SYMBOLS INTO THE CODE, THOSE ARE JUST FOR MARKING!!!!!
 
 Demo: https://drive.google.com/file/d/198BDhGoVs8IzVTVeYsoB0dVdQ9YS-HwQ/view?usp=sharing
-
