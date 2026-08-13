@@ -1,8 +1,6 @@
 # Celly-With-Kelly: Your New Virtual Swim Coach. 
 ## Anywhere. Any day. Anytime.
 
-<img width="592" height="165" alt="Screenshot 2026-08-12 212109" src="https://github.com/user-attachments/assets/a57025cc-9c2a-41db-82a1-406f5956a581" />
-
 ## Features:
 Analysis: Looks at a photo or video of a swimmer in the pool.
 
@@ -67,5 +65,7 @@ The platform will process your file and generate two outputs
 Swim Drill Report: A customized breakdown printed directly on your screen.
 
 Visual Analysis: A newly saved file named output_analysis.mp4 or output_analysis.jpg featuring overlayed AI tracking lines. 
+
+<img width="592" height="165" alt="Screenshot 2026-08-12 212109" src="https://github.com/user-attachments/assets/a57025cc-9c2a-41db-82a1-406f5956a581" />
 
 Demo: https://drive.google.com/file/d/198BDhGoVs8IzVTVeYsoB0dVdQ9YS-HwQ/view?usp=sharing
