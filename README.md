@@ -14,12 +14,16 @@ Stroke Correction: Finds common errors for your chosen stroke, such as a dropped
 
 Training Report: Prints a clear report with specific drills to fix your form and increase your speed.
 
-## Why an Online Coach?:
-It is always available
+## Why an Online Coach? How can it help the community?:
+It is always available:  You don't have to show up at 5:30 AM if you hate mornings. You can just practice when the pool is open.
 
-It is affordable (completely free)
+It is affordable (completely free): Private coaches cost a lot, but this lets regular people get awesome tips without going broke.
 
-You get instant feedback
+Saves video proof: You can record your swimming on your phone, upload it, and the coach draws on your video to show you what you're doing wrong.
+
+Helps the school team: If your school coach is just an English teacher who volunteered, the virtual coach can give them actual workouts to use based on everyone's personal skill level.
+
+Custom workouts: You get a specific plan for your events instead of just doing the exact same set as everyone else.
 
 ## Preparation:
 
