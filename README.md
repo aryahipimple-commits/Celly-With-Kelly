@@ -27,7 +27,7 @@ Custom workouts: You get a specific plan for your events instead of just doing t
 
 Open your terminal and run the following command to install the required libraries:
 
-    'pip install --upgrade ultralytics opencv-python numpy yt-dlp'
+    pip install --upgrade ultralytics opencv-python numpy yt-dlp
     
 What each does:
 
@@ -43,11 +43,11 @@ Press "Ctrl + C" multiple times to stop active background processes.
 
 Navigate to your project directory: 
 
-    cd swim-stroke-pose.v1i.yolov83. 
+    cd swim-stroke-pose.v1i.yolov83
 
 Initialize the python script by executing: 
     
-    'python3 -u Final-Project.py4'.
+    python3 -u Final-Project.py4
 
 When prompted by the terminal, provide the following information -> Swim Stroke: Type in your specific swimming stroke (freestyle, breaststroke, butterfly, backstroke)
 
